@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { --primary: #8B5CF6; --accent: #7C3AED; }
+body { @apply bg-dark-900 text-white; }
+.glass { @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl; }
+.glow { box-shadow: 0 0 30px color-mix(in srgb, var(--primary) 30%, transparent); }
+.badge-xiaomi { @apply px-3 py-1 bg-orange-500/20 text-orange-400 rounded-full text-xs font-semibold; }
